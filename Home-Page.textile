@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <!-- LOGO or WEBSITE NAME : START -->
+<div id="orderTitle" class="order-title">
+
+        <h1>
+          <a href='/' class="logo text">CALLA EHLONA DREW</a>
+        </h1>
+
+    </div>
+  <!-- LOGO or WEBSITE NAME : END -->
+
+
+      <nav id="menu" class="hide-for-small">
+        <ul>
+
+
+          <li class="item  selected ">
+            <a href='/home' >Home</a>
+          </li>
+
+
+
+          <li class="item ">
+            <a href='/embroidery' >Embroidery</a>
+          </li>
+
+
+
+          <li class="item ">
+            <a href='/art' >Art</a>
+          </li>
+
+
+
+          <li class="item ">
+            <a href='/maps' >Maps</a>
+          </li>
+
+
+
+          <li class="item ">
+            <a href='/comics' >Comics</a>
+          </li>
+
+
+
+          <li class="item ">
+            <a href='/5897863-contact' >Contact</a>
+          </li>
+
+
+        </ul>
+      </nav>
+
+
+      </div>
+
+
+      <!-- MOBILE NAV:START -->
+      <div data-mobile-nav="" class="mobile-nav hide-for-large">
+        <div id="orderTitle" class="order-title order-title-mobile">
+
+            <h1>
+              <a href='/' class="logo text">CALLA EHLONA DREW</a>
+            </h1>
+
+        </div>
+
+        <div class="mobile-items-wrap">
+          <nav id="menu">
+            <ul>
+
+
+              <li class="mobile-item  selected ">
+                <a href='/home' >Home</a>
+              </li>
+
+
+
+              <li class="mobile-item ">
+                <a href='/embroidery' >Embroidery</a>
+              </li>
+
+
+
+              <li class="mobile-item ">
+                <a href='/art' >Art</a>
+              </li>
+
+
+
+              <li class="mobile-item ">
+                <a href='/maps' >Maps</a>
+              </li>
+
+
+
+              <li class="mobile-item ">
+                <a href='/comics' >Comics</a>
+              </li>
+
+
+
+              <li class="mobile-item ">
+                <a href='/5897863-contact' >Contact</a>
+              </li>
+
+
+            </ul>
+          </nav>
+
+
+        </div>
+      </div>
+    </div>
+
+    <!-- MOBILE NAV:END -->
